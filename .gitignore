@@ -1,0 +1,5 @@
+# Ignore the private key file
+private.pem
+
+.env
+*.env
